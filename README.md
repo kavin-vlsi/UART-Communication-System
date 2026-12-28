@@ -29,14 +29,18 @@ The system consists of:
 # Project Directory
 
 UART-Communication-System/
+│
 ├── rtl/
 │   ├── uart_tx.v
 │   ├── uart_rx.v
 │   ├── baud_generator.v
 │   └── uart_top.v
+│
 ├── testbench/
 │   └── tb_uart.v
+│
 └── README.md
+
 
 # Tools
 
